@@ -1,4 +1,4 @@
-# trtt-free-api-directory
+# TRTT Free API Directory
 
 **TRTT Voyage repository workspace**
 
