@@ -1,4 +1,4 @@
-# trtt-free-api-directory
+# TRTT Free API Directory
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
